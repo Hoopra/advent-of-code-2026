@@ -92,7 +92,7 @@ fn drain_best_waypoint(
     map: &mut HashMap<Color, usize>,
     waypoint: &Color,
 ) -> Option<(Color, usize)> {
-    if map.len() == 0 {
+    if map.is_empty() {
         return None;
     }
 

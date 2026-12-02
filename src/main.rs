@@ -8,7 +8,7 @@ fn execute_day<T: Display>(part1: impl FnOnce() -> T, part2: impl FnOnce() -> T)
     let start = Instant::now();
     println!("part 1: {} ({}µs)", part1(), start.elapsed().as_micros());
     let start = Instant::now();
-    println!("part 2: {} ({}µs)", part2(), start.elapsed().as_micros(),);
+    println!("part 2: {} ({}µs)", part2(), start.elapsed().as_micros());
 }
 
 fn main() {

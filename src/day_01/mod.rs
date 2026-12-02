@@ -21,7 +21,7 @@ enum SortDirection {
 }
 
 fn sort_by_occurrence(map: &HashMap<u32, u32>, direction: SortDirection) -> Vec<(&u32, &u32)> {
-    let mut sortable: Vec<(&u32, &u32)> = map.into_iter().collect();
+    let mut sortable: Vec<(&u32, &u32)> = map.iter().collect();
 
     sortable.sort_by(|a, b| match direction {
         SortDirection::Descending => b.1.cmp(a.1),
