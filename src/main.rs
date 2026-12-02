@@ -1,4 +1,5 @@
 mod day_01;
+mod day_02;
 mod util;
 
 use std::{fmt::Display, io::stdin, time::Instant};
@@ -6,7 +7,8 @@ use std::{fmt::Display, io::stdin, time::Instant};
 fn execute_day<T: Display>(part1: impl FnOnce() -> T, part2: impl FnOnce() -> T) {
     let start = Instant::now();
     println!("part 1: {} ({}µs)", part1(), start.elapsed().as_micros());
-    println!("part 2: {} ({}µs)", part2(), start.elapsed().as_micros());
+    let start = Instant::now();
+    println!("part 2: {} ({}µs)", part2(), start.elapsed().as_micros(),);
 }
 
 fn main() {
@@ -19,7 +21,8 @@ fn main() {
     println!("day {day}");
 
     match day {
-        1 => execute_day(day_01::solve_part_1, day_01::solve_part_2),
+        1 => execute_day(day_01::part_1, day_01::part_2),
+        2 => execute_day(day_02::part_1, day_02::part_2),
         _ => {
             println!("not yet solved");
         }

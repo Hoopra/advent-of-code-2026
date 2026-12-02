@@ -31,7 +31,7 @@ fn sort_by_occurrence(map: &HashMap<u32, u32>, direction: SortDirection) -> Vec<
     sortable
 }
 
-pub fn solve_part_1() -> u32 {
+pub fn part_1() -> u32 {
     let input = read_input("src/day_01/input.txt");
     let map = construct_map(&input);
 
@@ -41,7 +41,7 @@ pub fn solve_part_1() -> u32 {
         .fold(1, |result, next| result * next.0)
 }
 
-pub fn solve_part_2() -> u32 {
+pub fn part_2() -> u32 {
     let input = read_input("src/day_01/input.txt");
     let map = construct_map(&input);
 
