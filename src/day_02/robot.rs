@@ -2,15 +2,14 @@ use std::collections::HashMap;
 
 const SEQUENCE_LENGTH: usize = 6;
 
-#[repr(usize)]
 #[derive(Debug, Clone, PartialEq, PartialOrd, Eq, Hash)]
 enum Color {
-    Red = 0,
-    Orange = 1,
-    Yellow = 2,
-    Green = 3,
-    Blue = 4,
-    Violet = 5,
+    Red,
+    Orange,
+    Yellow,
+    Green,
+    Blue,
+    Violet,
 }
 
 impl Color {
