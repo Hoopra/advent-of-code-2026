@@ -4,6 +4,7 @@ mod day_03;
 mod day_04;
 mod day_05;
 mod day_06;
+mod day_07;
 mod util;
 
 use std::{fmt::Display, io::stdin, time::Instant};
@@ -31,6 +32,7 @@ fn main() {
         4 => execute_day(day_04::part_1, day_04::part_2),
         5 => execute_day(day_05::part_1, day_05::part_2),
         6 => execute_day(day_06::part_1, day_06::part_2),
+        7 => execute_day(day_07::part_1, day_07::part_2),
         _ => {
             println!("not yet solved");
         }

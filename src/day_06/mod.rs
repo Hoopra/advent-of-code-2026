@@ -10,7 +10,7 @@ pub fn part_1() -> usize {
 }
 
 pub fn part_2() -> usize {
-    let input = read_input("src/day_06/input.txt");
+    let _input = read_input("src/day_06/input.txt");
 
     0
 }
